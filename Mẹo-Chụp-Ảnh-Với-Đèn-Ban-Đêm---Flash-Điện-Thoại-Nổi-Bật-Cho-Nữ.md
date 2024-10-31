@@ -1,4 +1,5 @@
 ****Ban đêm là thời điểm tuyệt vời để tạo ra những bức ảnh thật lung linh và huyền ảo. Nhưng để [chụp ảnh ban đêm cho nữ](https://tiemnhasmlie.com.vn/2024/10/23/dich-vu-tiem-nha-smile/) mà nổi bật và lộng lẫy thì ánh sáng là yếu tố quyết định. Với ánh sáng từ đèn flash điện thoại, bạn hoàn toàn có thể tỏa sáng ngay cả trong bóng tối! Hãy cùng khám phá cách sử dụng ánh sáng đèn ban đêm, flash điện thoại sao cho tự nhiên và ấn tượng nhất.****
+![Tiệm Nhà Smile](https://tiemnhasmlie.com.vn/wp-content/uploads/2024/10/Have-Any-Questions-1-2-1536x864.png)
 
 **1. Lựa chọn góc chụp đẹp để ánh sáng làm nổi bật**
 Khi sử dụng đèn flash điện thoại vào ban đêm, hãy thử nhiều góc chụp khác nhau để ánh sáng chiếu đến khuôn mặt và tôn lên những nét đẹp của bạn. Chọn góc từ trên cao sẽ giúp che bớt bóng do flash gây ra, đồng thời làm khuôn mặt trông thon gọn hơn.
